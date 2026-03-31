@@ -46,7 +46,7 @@ AI_RESUME_ANALYZER/
 # Installation
 
 1. Clone Repository
-git clone https://github.com/shamalashivani/AI-Resume-Analyzer
+git clone https://github.com/shamalashivani/AI-Resume-Analyser
 
 
 2. Create Virtual Environment
